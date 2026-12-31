@@ -1,0 +1,16 @@
+Accomplishments:
+
+INPUT DATA SCREEN:
+- Added a simple “remove” feature that allows the user to slide on the expenses after inputting them to remove them. This actually removes them from the database, not just the screen displaying the most recent expenses.
+- Make the screen scrollable, allowing the user to see the latest 10 of its recent input transactions
+
+EXPENSE TOTALS SCREEN (NEW):
+- Allows users to view their total spend, accompanied by their spend in each of the 6 categories.
+- “View Pie Charts” button, that allows users to view their expense data in the form of a pie chart.
+
+*used fl chart package for pie chart
+
+BUDGETS SCREEN (NEW):
+- Allows users to input budget values for each of the six categories. This data also gets inserted into the database.
+- “Analyze spending” button, which lets users see exactly how far they are below/above their budget.
+

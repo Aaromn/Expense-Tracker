@@ -1,0 +1,15 @@
+Milestone 1 goals:
+- Data input tab finished
+- Users can add expenses and group them into different categories
+- Make sure data is properly being stored 
+
+All of these goals have been met. Although the data being stored can not be seen in the app yet, it is being properly stored if you check the print statements in the terminal. 
+
+
+Currently there is no troubles and we will just need to keep on making progress.
+
+
+Used packages:
+path: Simply as a means to edit paths to work on any device.
+
+sqflite: Used so that we can persist data and use it's many functions to manipulate the data.

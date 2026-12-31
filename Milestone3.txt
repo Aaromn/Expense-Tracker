@@ -1,0 +1,19 @@
+Accomplishments:
+
+RECEIPT SCANNER SCREEN (NEW):
+- Allows users to take a picture of their receipt or select a picture from their photo gallery. The
+page then parses the info and retrieves the total as well as tries to guess the category the purchase
+belongs to based on key words. As we mentioned in our proposal, it's not always accurate, which is why
+we let the user edit the result before confirming.
+- Used image_picker, google_mlkit_text_recognition, sqflite
+
+HISTORY SCREEN (NEW):
+- Allows users to view their expense history for the past 6 months in the form of a graph.
+- Used fl_chart, sqflite
+
+NET DIFFERENCE SCREEN (NEW, *THIS IS ONE OF OUR STRETCH GOALS*):
+- Allows users to input their monthly income and see the difference between their income and expenses
+for the current month.
+- Used sqflite
+
+
